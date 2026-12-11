@@ -1,0 +1,128 @@
+# Welcome to GitHub Desktop!
+
+This is your README. READMEs are where you can communicate what your project is and how to use it.
+
+Write your name on line 6, save it, and then head back to GitHub Desktop.
+            <h3 class="h5 text-primary">Career Opportunities</h3>
+            <p class="mb-0">Explore pathways in software engineering, web development, data analytics, and more.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-4" id="subjects" aria-labelledby="subjects-heading">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-3">
+        <h2 id="subjects-heading" class="section-title h3 text-primary mb-0">Featured Subjects</h2>
+        <button type="button" class="btn my-button" data-bs-toggle="modal" data-bs-target="#admissionModal">Admission Enquiry</button>
+      </div>
+      <div class="row g-4">
+        <div class="col-12 col-md-6">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h4">Python Programming</h3>
+              <p class="card-text">Develop programming logic and create practical solutions with Python.</p>
+              <a href="#registration" class="btn btn-primary mt-auto align-self-start">Explore Python</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6">
+          <article class="card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h4">Introduction to Web Technologies</h3>
+              <p class="card-text">Understand the core technologies used to design accessible, responsive websites.</p>
+              <a href="#registration" class="btn btn-primary mt-auto align-self-start">Explore Web Tech</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-4" id="registration" aria-labelledby="registration-heading">
+      <h2 id="registration-heading" class="section-title h3 text-primary">Student Registration</h2>
+      <div class="row">
+        <div class="col-12 col-lg-8">
+          <form class="bg-white border rounded-3 p-3 p-md-4 shadow-sm">
+            <div class="mb-3">
+              <label for="studentName" class="form-label">Student Name</label>
+              <input type="text" class="form-control" id="studentName" name="studentName" placeholder="Enter your full name" required>
+            </div>
+            <div class="mb-3">
+              <label for="emailAddress" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="emailAddress" name="emailAddress" placeholder="name@example.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="course" class="form-label">Course</label>
+              <select class="form-select" id="course" name="course" required>
+                <option value="" selected disabled>Choose a course</option>
+                <option>Python Programming</option>
+                <option>Introduction to Web Technologies</option>
+                <option>CSE AIFT Foundation</option>
+              </select>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <button type="submit" class="btn btn-primary">Register</button>
+              <button type="button" class="btn btn-success">Submit</button>
+              <button type="reset" class="btn btn-danger">Cancel</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-4 mb-4" aria-labelledby="timetable-heading">
+      <h2 id="timetable-heading" class="section-title h3 text-primary">Weekly Timetable</h2>
+      <div class="table-responsive bg-white border rounded-3 shadow-sm">
+        <table class="table table-striped table-bordered mb-0">
+          <thead class="table-primary">
+            <tr>
+              <th scope="col">Day</th>
+              <th scope="col">Subject</th>
+              <th scope="col">Faculty</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Monday</td>
+              <td>Python Programming</td>
+              <td>Prof. (Dr.) Monika Sethi</td>
+            </tr>
+            <tr>
+              <td>Wednesday</td>
+              <td>Introduction to Web Technologies</td>
+              <td>Prof. (Dr.) Monika Sethi</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td>Programming Fundamentals</td>
+              <td>Prof. (Dr.) Monika Sethi</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white text-center p-3 mt-3" id="contact">
+    <p class="mb-1">Chitkara University, Punjab</p>
+    <p class="mb-1">CSE AIFT Batch 2026</p>
+    <p class="mb-0">Faculty: Prof. (Dr.) Monika Sethi</p>
+  </footer>
+
+  <div class="modal fade" id="admissionModal" tabindex="-1" aria-labelledby="admissionModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="admissionModalLabel">Admission Enquiry</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">Welcome to Chitkara University! Thank you for your interest.</div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
